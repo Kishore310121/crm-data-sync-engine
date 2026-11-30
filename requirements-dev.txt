@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest==9.2.0
+# only needed to regenerate README screenshots (python -m scripts.take_screenshots)
+playwright==1.65.2

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# secrets and local config
+.env
+*service-account*.json
+credentials*.json
+
+# runtime data (rebuilt from data/sample)
+data/*.db
+data/uploads/
+output/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
