@@ -1,0 +1,13 @@
+id,name,email,active
+usr_01,Ananya Iyer,ananya.iyer@helixa.example,true
+usr_02,Rohan Mehta,rohan.mehta@helixa.example,true
+usr_03,Priya Nair,priya.nair@helixa.example,true
+usr_04,Vikram Rao,vikram.rao@helixa.example,true
+usr_05,Sneha Kulkarni,sneha.kulkarni@helixa.example,true
+usr_06,Arjun Reddy,arjun.reddy@helixa.example,true
+usr_07,Kavya Menon,kavya.menon@helixa.example,true
+usr_08,Rahul Banerjee,rahul.banerjee@helixa.example,true
+usr_09,Meera Pillai,meera.pillai@helixa.example,true
+usr_10,Karthik Shetty,karthik.shetty@helixa.example,true
+usr_11,Divya Joshi,divya.joshi@helixa.example,true
+usr_12,Nikhil Verma,nikhil.verma@helixa.example,false

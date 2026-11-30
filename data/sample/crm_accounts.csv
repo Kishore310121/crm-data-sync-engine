@@ -1,0 +1,302 @@
+id,external_ref,account_name,city,region,segment,owner_id,contact_email,contact_phone,annual_contract_value,product_line,status
+acc_000001,HX-10001,Vertex Power,Lucknow,North,Enterprise,usr_10,ops@vertexpower.example,+919390402793,2552000.0,,Customer
+acc_000002,HX-10002,Cobalt Networks,Navi Mumbai,West,Mid-Market,usr_08,ops@cobaltnetworks.example,+918030509027,362000.0,,Prospect
+acc_000003,HX-10003,Evergreen Utilities,Jaipur,North,SMB,usr_11,ops@evergreenutilities.example,+918349621006,122000.0,,Prospect
+acc_000004,HX-10004,Quantum Networks,Navi Mumbai,West,Enterprise,usr_11,ops@quantumnetworks.example,+917327791474,3308000.0,,Prospect
+acc_000005,HX-10005,Lotus Telecom,Guwahati,East,SMB,usr_01,ops@lotustelecom.example,+918584175506,145000.0,,Customer
+acc_000006,HX-10006,Bluepeak Movers,Surat,West,Enterprise,usr_09,ops@bluepeakmovers.example,+919577690096,3689000.0,,Prospect
+acc_000007,HX-10007,Trident Telecom,Surat,West,Mid-Market,usr_09,ops@tridenttelecom.example,+919224738229,843000.0,,Customer
+acc_000008,HX-10008,Monsoon Engineering,Lucknow,North,Enterprise,usr_11,ops@monsoonengineering.example,+917440562206,3293000.0,,Customer
+acc_000009,HX-10009,Orion Diagnostics,Bengaluru,South,Enterprise,usr_11,ops@oriondiagnostics.example,+918961925365,3186000.0,,Customer
+acc_000010,HX-10010,Lotus Infra,Patna,East,Mid-Market,usr_07,ops@lotusinfra.example,+918860007896,482000.0,,Customer
+acc_000011,HX-10011,Apex Logistics,Mysuru,South,Mid-Market,usr_08,ops@apexlogistics.example,+919245790312,916000.0,,Prospect
+acc_000012,HX-10012,Crescent Telecom,Surat,West,SMB,usr_07,ops@crescenttelecom.example,+919395895984,190000.0,,Prospect
+acc_000013,HX-10013,Evergreen Power,Mumbai,West,Enterprise,usr_08,ops@evergreenpower.example,+919960663259,3291000.0,,Churned
+acc_000014,HX-10014,Pinnacle Diagnostics,Kochi,South,Enterprise,usr_02,ops@pinnaclediagnostics.example,+919785493491,2166000.0,,Customer
+acc_000015,HX-10015,Vertex Retail,Mumbai,West,SMB,usr_02,ops@vertexretail.example,+917000918992,158000.0,,Customer
+acc_000016,HX-10016,Nimbus Learning,Mysuru,South,SMB,usr_01,ops@nimbuslearning.example,+919346978943,233000.0,,Customer
+acc_000017,HX-10017,Granite Power,Mysuru,South,SMB,usr_10,ops@granitepower.example,+919113076312,193000.0,,Churned
+acc_000018,HX-10018,Lotus Retail,Navi Mumbai,West,Mid-Market,usr_09,ops@lotusretail.example,+918248461747,411000.0,,Customer
+acc_000019,HX-10019,Orion Networks,Patna,East,Mid-Market,usr_03,ops@orionnetworks.example,+919233515788,844000.0,,Prospect
+acc_000020,HX-10020,Vertex Infra,Noida,North,SMB,usr_11,ops@vertexinfra.example,+918517853490,230000.0,,Churned
+acc_000021,HX-10021,Apex Hotels,Ahmedabad,West,SMB,usr_08,ops@apexhotels.example,+918400342938,227000.0,,Customer
+acc_000022,HX-10022,Redwood Learning,Mysuru,South,SMB,usr_04,ops@redwoodlearning.example,+918862330308,184000.0,,Customer
+acc_000023,HX-10023,Summit Freight,Delhi,North,Mid-Market,usr_04,ops@summitfreight.example,+919779833638,913000.0,,Prospect
+acc_000024,HX-10024,Lotus Movers,Gurugram,North,SMB,usr_08,ops@lotusmovers.example,+919914713296,222000.0,,Prospect
+acc_000025,HX-10025,Trident Retail,Chennai,South,SMB,usr_07,ops@tridentretail.example,+918171696706,154000.0,,Customer
+acc_000026,HX-10026,Nimbus Infra,Bhubaneswar,East,SMB,usr_05,ops@nimbusinfra.example,+918992500832,165000.0,,Customer
+acc_000027,HX-10027,Silverline Telecom,Navi Mumbai,West,SMB,usr_08,ops@silverlinetelecom.example,+918909469009,108000.0,,Customer
+acc_000028,HX-10028,Pinnacle Utilities,Gurugram,North,Enterprise,usr_01,ops@pinnacleutilities.example,+917399945615,3697000.0,,Customer
+acc_000029,HX-10029,Silverline Hotels,Hyderabad,South,Enterprise,usr_03,ops@silverlinehotels.example,+918510547414,2905000.0,,Customer
+acc_000030,HX-10030,Vertex Learning,Bhubaneswar,East,Mid-Market,usr_10,ops@vertexlearning.example,+918265727380,698000.0,,Customer
+acc_000031,HX-10031,Orion Facility Services,Patna,East,SMB,usr_03,ops@orionfacilityservices.example,+917455420009,193000.0,,Customer
+acc_000032,HX-10032,Sapphire Freight,Noida,North,Mid-Market,usr_10,ops@sapphirefreight.example,+917274512978,535000.0,,Prospect
+acc_000033,HX-10033,Pinnacle Telecom,Noida,North,SMB,usr_07,ops@pinnacletelecom.example,+917066271313,99000.0,,Prospect
+acc_000034,HX-10034,Evergreen Facility Services,Lucknow,North,Mid-Market,usr_06,ops@evergreenfacilityservices.example,+918352804891,828000.0,,Customer
+acc_000035,HX-10035,Granite Builders,Noida,North,Enterprise,usr_10,ops@granitebuilders.example,+917926150545,2985000.0,,Customer
+acc_000036,HX-10036,Falcon Movers,Lucknow,North,Mid-Market,usr_11,ops@falconmovers.example,+918080517428,593000.0,,Churned
+acc_000037,HX-10037,Quantum Logistics,Ahmedabad,West,Enterprise,usr_06,ops@quantumlogistics.example,+918243632232,3318000.0,,Customer
+acc_000038,HX-10038,Vertex Telecom,Mumbai,West,SMB,usr_09,ops@vertextelecom.example,+918470956925,120000.0,,Prospect
+acc_000039,HX-10039,Vertex Engineering,Gurugram,North,SMB,usr_09,ops@vertexengineering.example,+918520593017,180000.0,,Churned
+acc_000040,HX-10040,Evergreen Logistics,Ahmedabad,West,Mid-Market,usr_07,ops@evergreenlogistics.example,+918649722352,586000.0,,Customer
+acc_000041,HX-10041,Falcon Retail,Bengaluru,South,SMB,usr_11,ops@falconretail.example,+919324997871,193000.0,,Prospect
+acc_000042,HX-10042,Pinnacle Networks,Bengaluru,South,SMB,usr_05,ops@pinnaclenetworks.example,+919324221467,162000.0,,Prospect
+acc_000043,HX-10043,Horizon Engineering,Lucknow,North,Enterprise,usr_01,ops@horizonengineering.example,+919792644554,3665000.0,,Customer
+acc_000044,HX-10044,Pinnacle Power,Kolkata,East,SMB,usr_11,ops@pinnaclepower.example,+918042845984,161000.0,,Churned
+acc_000045,HX-10045,Falcon Hotels,Kochi,South,Enterprise,usr_06,ops@falconhotels.example,+917998634558,2904000.0,,Prospect
+acc_000046,HX-10046,Crescent Power,Patna,East,SMB,usr_09,ops@crescentpower.example,+919036083611,225000.0,,Customer
+acc_000047,HX-10047,Evergreen Retail,Chennai,South,Mid-Market,usr_08,ops@evergreenretail.example,+917022814044,930000.0,,Customer
+acc_000048,HX-10048,Trident Builders,Pune,West,Mid-Market,usr_02,ops@tridentbuilders.example,+918284350722,584000.0,,Customer
+acc_000049,HX-10049,Orion Builders,Delhi,North,Enterprise,usr_09,ops@orionbuilders.example,+917932534395,3625000.0,,Customer
+acc_000050,HX-10050,Evergreen Learning,Jaipur,North,Enterprise,usr_09,ops@evergreenlearning.example,+919218762629,3530000.0,,Customer
+acc_000051,HX-10051,Trident Facility Services,Jaipur,North,SMB,usr_06,ops@tridentfacilityservices.example,+919351453207,129000.0,,Prospect
+acc_000052,HX-10052,Saffron Freight,Hyderabad,South,SMB,usr_05,ops@saffronfreight.example,+919324287353,133000.0,,Prospect
+acc_000053,HX-10053,Bluepeak Retail,Jaipur,North,Enterprise,usr_07,ops@bluepeakretail.example,+918527539997,3530000.0,,Churned
+acc_000054,HX-10054,Lotus Engineering,Lucknow,North,SMB,usr_03,ops@lotusengineering.example,+917704108340,94000.0,,Prospect
+acc_000055,HX-10055,Meridian Freight,Delhi,North,Enterprise,usr_06,ops@meridianfreight.example,+918299866628,2040000.0,,Prospect
+acc_000056,HX-10056,Indigo Retail,Hyderabad,South,SMB,usr_08,ops@indigoretail.example,+917461251642,221000.0,,Customer
+acc_000057,HX-10057,Bluepeak Telecom,Guwahati,East,Mid-Market,usr_08,ops@bluepeaktelecom.example,+919142112363,433000.0,,Customer
+acc_000058,HX-10058,Quantum Freight,Ahmedabad,West,Enterprise,usr_02,ops@quantumfreight.example,+917296502462,3448000.0,,Prospect
+acc_000059,HX-10059,Northstar Networks,Bhubaneswar,East,SMB,usr_03,ops@northstarnetworks.example,+918395873060,155000.0,,Customer
+acc_000060,HX-10060,Horizon Movers,Pune,West,SMB,usr_04,ops@horizonmovers.example,+918988599924,123000.0,,Customer
+acc_000061,HX-10061,Quantum Infra,Surat,West,SMB,usr_10,ops@quantuminfra.example,+919821111913,200000.0,,Customer
+acc_000062,HX-10062,Horizon Utilities,Jaipur,North,SMB,usr_05,ops@horizonutilities.example,+917624326310,172000.0,,Prospect
+acc_000063,HX-10063,Lotus Networks,Lucknow,North,SMB,usr_08,ops@lotusnetworks.example,+919719538591,150000.0,,Prospect
+acc_000064,HX-10064,Meridian Power,Surat,West,SMB,usr_11,ops@meridianpower.example,+919718655542,233000.0,,Customer
+acc_000065,HX-10065,Lotus Hotels,Hyderabad,South,SMB,usr_01,ops@lotushotels.example,+918716971064,199000.0,,Prospect
+acc_000066,HX-10066,Lotus Builders,Patna,East,SMB,usr_08,ops@lotusbuilders.example,+919074115801,141000.0,,Prospect
+acc_000067,HX-10067,Vertex Freight,Bhubaneswar,East,SMB,usr_08,ops@vertexfreight.example,+919211657126,132000.0,,Customer
+acc_000068,HX-10068,Nimbus Hotels,Bengaluru,South,Mid-Market,usr_02,ops@nimbushotels.example,+917669271985,558000.0,,Prospect
+acc_000069,HX-10069,Redwood Retail,Bengaluru,South,Mid-Market,usr_10,ops@redwoodretail.example,+918791169101,787000.0,,Customer
+acc_000070,HX-10070,Vertex Logistics,Kolkata,East,Enterprise,usr_03,ops@vertexlogistics.example,+919363229934,3336000.0,,Churned
+acc_000071,HX-10071,Northstar Freight,Guwahati,East,SMB,usr_10,ops@northstarfreight.example,+919060263284,128000.0,,Customer
+acc_000072,HX-10072,Pinnacle Logistics,Surat,West,SMB,usr_06,ops@pinnaclelogistics.example,+918090289435,215000.0,,Customer
+acc_000073,HX-10073,Quantum Telecom,Navi Mumbai,West,SMB,usr_01,ops@quantumtelecom.example,+918764624485,219000.0,,Customer
+acc_000074,HX-10074,Granite Freight,Kolkata,East,Enterprise,usr_09,ops@granitefreight.example,+919243875282,2990000.0,,Customer
+acc_000075,HX-10075,Falcon Power,Bhubaneswar,East,SMB,usr_05,ops@falconpower.example,+919267712470,168000.0,,Prospect
+acc_000076,HX-10076,Vertex Movers,Chennai,South,SMB,usr_04,ops@vertexmovers.example,+918842489764,166000.0,,Customer
+acc_000077,HX-10077,Meridian Diagnostics,Hyderabad,South,Mid-Market,usr_06,ops@meridiandiagnostics.example,+919795490963,595000.0,,Customer
+acc_000078,HX-10078,Orion Learning,Chennai,South,Mid-Market,usr_11,ops@orionlearning.example,+919460768772,397000.0,,Customer
+acc_000079,HX-10079,Zenith Telecom,Bhubaneswar,East,Enterprise,usr_03,ops@zenithtelecom.example,+918149155194,3908000.0,,Customer
+acc_000080,HX-10080,Sapphire Engineering,Gurugram,North,Mid-Market,usr_07,ops@sapphireengineering.example,+919754040914,734000.0,,Churned
+acc_000081,HX-10081,Apex Telecom,Mysuru,South,Mid-Market,usr_02,ops@apextelecom.example,+918999907928,768000.0,,Customer
+acc_000082,HX-10082,Meridian Hotels,Delhi,North,SMB,usr_02,ops@meridianhotels.example,+918516235320,178000.0,,Customer
+acc_000083,HX-10083,Monsoon Logistics,Bengaluru,South,Mid-Market,usr_07,ops@monsoonlogistics.example,+919849277903,620000.0,,Customer
+acc_000084,HX-10084,Sapphire Retail,Kochi,South,Mid-Market,usr_04,ops@sapphireretail.example,+918599229892,455000.0,,Churned
+acc_000085,HX-10085,Silverline Builders,Ahmedabad,West,SMB,usr_04,ops@silverlinebuilders.example,+918325887761,184000.0,,Customer
+acc_000086,HX-10086,Lotus Learning,Pune,West,SMB,usr_04,ops@lotuslearning.example,+917497584234,203000.0,,Prospect
+acc_000087,HX-10087,Falcon Learning,Chennai,South,SMB,usr_11,ops@falconlearning.example,+918862241519,118000.0,,Churned
+acc_000088,HX-10088,Silverline Logistics,Hyderabad,South,Mid-Market,usr_05,ops@silverlinelogistics.example,+918568638070,599000.0,,Customer
+acc_000089,HX-10089,Redwood Movers,Patna,East,Enterprise,usr_03,ops@redwoodmovers.example,+917461549298,3483000.0,,Customer
+acc_000090,HX-10090,Quantum Diagnostics,Navi Mumbai,West,Mid-Market,usr_01,ops@quantumdiagnostics.example,+919998686291,762000.0,,Prospect
+acc_000091,HX-10091,Pinnacle Freight,Noida,North,SMB,usr_09,ops@pinnaclefreight.example,+919256563963,213000.0,,Churned
+acc_000092,HX-10092,Zenith Facility Services,Jaipur,North,SMB,usr_10,ops@zenithfacilityservices.example,+917467280591,148000.0,,Customer
+acc_000093,HX-10093,Saffron Diagnostics,Pune,West,Mid-Market,usr_06,ops@saffrondiagnostics.example,+917576902591,376000.0,,Prospect
+acc_000094,HX-10094,Sapphire Hotels,Kolkata,East,SMB,usr_02,ops@sapphirehotels.example,+919585387223,168000.0,,Customer
+acc_000095,HX-10095,Horizon Builders,Kochi,South,SMB,usr_04,ops@horizonbuilders.example,+918384070042,198000.0,,Customer
+acc_000096,HX-10096,Summit Infra,Hyderabad,South,Mid-Market,usr_07,ops@summitinfra.example,+917177314931,653000.0,,Customer
+acc_000097,HX-10097,Monsoon Facility Services,Surat,West,Mid-Market,usr_09,ops@monsoonfacilityservices.example,+917070219879,659000.0,,Prospect
+acc_000098,HX-10098,Cobalt Logistics,Ahmedabad,West,Mid-Market,usr_04,ops@cobaltlogistics.example,+919239179132,548000.0,,Customer
+acc_000099,HX-10099,Cobalt Learning,Lucknow,North,SMB,usr_03,ops@cobaltlearning.example,+919277946209,108000.0,,Prospect
+acc_000100,HX-10100,Crescent Learning,Jaipur,North,Mid-Market,usr_07,ops@crescentlearning.example,+917476995173,841000.0,,Customer
+acc_000101,HX-10101,Silverline Infra,Delhi,North,SMB,usr_05,ops@silverlineinfra.example,+917725837491,169000.0,,Churned
+acc_000102,HX-10102,Nimbus Telecom,Bengaluru,South,Enterprise,usr_04,ops@nimbustelecom.example,+919709625858,3508000.0,,Customer
+acc_000103,HX-10103,Redwood Hotels,Jaipur,North,SMB,usr_09,ops@redwoodhotels.example,+919707891609,230000.0,,Churned
+acc_000104,HX-10104,Crescent Freight,Mumbai,West,SMB,usr_03,ops@crescentfreight.example,+919799751521,100000.0,,Prospect
+acc_000105,HX-10105,Granite Logistics,Mumbai,West,Enterprise,usr_09,ops@granitelogistics.example,+917719820469,2869000.0,,Customer
+acc_000106,HX-10106,Northstar Utilities,Gurugram,North,Mid-Market,usr_09,ops@northstarutilities.example,+918687836578,638000.0,,Prospect
+acc_000107,HX-10107,Apex Infra,Surat,West,Mid-Market,usr_11,ops@apexinfra.example,+919673755468,467000.0,,Prospect
+acc_000108,HX-10108,Trident Networks,Bhubaneswar,East,SMB,usr_08,ops@tridentnetworks.example,+917396922326,93000.0,,Prospect
+acc_000109,HX-10109,Saffron Utilities,Kochi,South,Enterprise,usr_03,ops@saffronutilities.example,+919949401905,3497000.0,,Prospect
+acc_000110,HX-10110,Lotus Facility Services,Kochi,South,SMB,usr_02,ops@lotusfacilityservices.example,+919997793276,165000.0,,Customer
+acc_000111,HX-10111,Saffron Power,Kolkata,East,SMB,usr_11,ops@saffronpower.example,+918083575545,126000.0,,Prospect
+acc_000112,HX-10112,Summit Telecom,Mysuru,South,SMB,usr_01,ops@summittelecom.example,+917122630380,141000.0,,Customer
+acc_000113,HX-10113,Saffron Facility Services,Chennai,South,Mid-Market,usr_10,ops@saffronfacilityservices.example,+919158702155,920000.0,,Customer
+acc_000114,HX-10114,Nimbus Engineering,Noida,North,Mid-Market,usr_03,ops@nimbusengineering.example,+918751108432,924000.0,,Prospect
+acc_000115,HX-10115,Indigo Telecom,Bengaluru,South,SMB,usr_08,ops@indigotelecom.example,+919522269335,108000.0,,Prospect
+acc_000116,HX-10116,Horizon Diagnostics,Noida,North,Enterprise,usr_08,ops@horizondiagnostics.example,+918906995019,3320000.0,,Customer
+acc_000117,HX-10117,Silverline Diagnostics,Bhubaneswar,East,Enterprise,usr_02,ops@silverlinediagnostics.example,+919630287008,2870000.0,,Prospect
+acc_000118,HX-10118,Meridian Telecom,Ahmedabad,West,SMB,usr_03,ops@meridiantelecom.example,+917435967896,124000.0,,Prospect
+acc_000119,HX-10119,Horizon Freight,Navi Mumbai,West,SMB,usr_05,ops@horizonfreight.example,+919331861560,171000.0,,Prospect
+acc_000120,HX-10120,Sapphire Utilities,Pune,West,Mid-Market,usr_08,ops@sapphireutilities.example,+918611271616,742000.0,,Customer
+acc_000121,HX-10121,Indigo Hotels,Patna,East,Mid-Market,usr_04,ops@indigohotels.example,+919968525950,738000.0,,Customer
+acc_000122,HX-10122,Falcon Utilities,Guwahati,East,Enterprise,usr_07,ops@falconutilities.example,+919258100662,2051000.0,,Customer
+acc_000123,HX-10123,Indigo Movers,Bhubaneswar,East,Enterprise,usr_09,ops@indigomovers.example,+919510850726,2445000.0,,Customer
+acc_000124,HX-10124,Apex Facility Services,Kochi,South,SMB,usr_10,ops@apexfacilityservices.example,+918690488427,161000.0,,Customer
+acc_000125,HX-10125,Nimbus Facility Services,Delhi,North,SMB,usr_08,ops@nimbusfacilityservices.example,+919583375096,142000.0,,Customer
+acc_000126,HX-10126,Granite Facility Services,Ahmedabad,West,SMB,usr_01,ops@granitefacilityservices.example,+917415379237,224000.0,,Customer
+acc_000127,HX-10127,Falcon Engineering,Mumbai,West,Mid-Market,usr_11,ops@falconengineering.example,+917453029978,856000.0,,Prospect
+acc_000128,HX-10128,Lotus Utilities,Pune,West,SMB,usr_02,ops@lotusutilities.example,+917371923858,142000.0,,Prospect
+acc_000129,HX-10129,Redwood Utilities,Lucknow,North,Enterprise,usr_07,ops@redwoodutilities.example,+917562387933,1728000.0,,Customer
+acc_000130,HX-10130,Silverline Movers,Delhi,North,SMB,usr_08,ops@silverlinemovers.example,+919042576169,143000.0,,Prospect
+acc_000131,HX-10131,Zenith Infra,Bengaluru,South,SMB,usr_05,ops@zenithinfra.example,+919340869636,169000.0,,Customer
+acc_000132,HX-10132,Quantum Engineering,Lucknow,North,Enterprise,usr_10,ops@quantumengineering.example,+918320839241,2145000.0,,Customer
+acc_000133,HX-10133,Vertex Builders,Bengaluru,South,SMB,usr_07,ops@vertexbuilders.example,+919721921317,102000.0,,Customer
+acc_000134,HX-10134,Silverline Utilities,Bhubaneswar,East,SMB,usr_09,ops@silverlineutilities.example,+918799850936,128000.0,,Customer
+acc_000135,HX-10135,Pinnacle Hotels,Ahmedabad,West,SMB,usr_04,ops@pinnaclehotels.example,+919536470874,156000.0,,Prospect
+acc_000136,HX-10136,Vertex Utilities,Chennai,South,SMB,usr_10,ops@vertexutilities.example,+919555246332,141000.0,,Prospect
+acc_000137,HX-10137,Bluepeak Freight,Navi Mumbai,West,Mid-Market,usr_07,ops@bluepeakfreight.example,+919901804926,424000.0,,Prospect
+acc_000138,HX-10138,Silverline Networks,Navi Mumbai,West,Mid-Market,usr_07,ops@silverlinenetworks.example,+918538722812,369000.0,,Prospect
+acc_000139,HX-10139,Cobalt Power,Kolkata,East,Mid-Market,usr_06,ops@cobaltpower.example,+918775348406,640000.0,,Customer
+acc_000140,HX-10140,Monsoon Power,Ahmedabad,West,SMB,usr_05,ops@monsoonpower.example,+917009581880,121000.0,,Prospect
+acc_000141,HX-10141,Summit Engineering,Lucknow,North,Mid-Market,usr_09,ops@summitengineering.example,+918959073704,422000.0,,Customer
+acc_000142,HX-10142,Trident Freight,Delhi,North,SMB,usr_07,ops@tridentfreight.example,+917985187637,107000.0,,Churned
+acc_000143,HX-10143,Vertex Networks,Jaipur,North,Enterprise,usr_01,ops@vertexnetworks.example,+917588098950,2602000.0,,Customer
+acc_000144,HX-10144,Monsoon Networks,Guwahati,East,SMB,usr_09,ops@monsoonnetworks.example,+919905183962,215000.0,,Customer
+acc_000145,HX-10145,Evergreen Engineering,Bhubaneswar,East,Mid-Market,usr_10,ops@evergreenengineering.example,+918705945355,790000.0,,Prospect
+acc_000146,HX-10146,Saffron Infra,Pune,West,SMB,usr_01,ops@saffroninfra.example,+918234500745,207000.0,,Prospect
+acc_000147,HX-10147,Orion Infra,Kochi,South,SMB,usr_09,ops@orioninfra.example,+919668999204,113000.0,,Prospect
+acc_000148,HX-10148,Apex Movers,Jaipur,North,SMB,usr_02,ops@apexmovers.example,+918543651333,149000.0,,Prospect
+acc_000149,HX-10149,Apex Power,Gurugram,North,SMB,usr_04,ops@apexpower.example,+918461073301,128000.0,,Prospect
+acc_000150,HX-10150,Meridian Retail,Pune,West,Mid-Market,usr_03,ops@meridianretail.example,+917642823073,477000.0,,Prospect
+acc_000151,HX-10151,Pinnacle Learning,Pune,West,SMB,usr_03,ops@pinnaclelearning.example,+918544600417,161000.0,,Churned
+acc_000152,HX-10152,Indigo Engineering,Kolkata,East,Mid-Market,usr_09,ops@indigoengineering.example,+918482401700,869000.0,,Prospect
+acc_000153,HX-10153,Granite Movers,Gurugram,North,Enterprise,usr_05,ops@granitemovers.example,+918951131098,2481000.0,,Customer
+acc_000154,HX-10154,Meridian Facility Services,Hyderabad,South,SMB,usr_11,ops@meridianfacilityservices.example,+918779733142,101000.0,,Prospect
+acc_000155,HX-10155,Meridian Movers,Noida,North,Enterprise,usr_07,ops@meridianmovers.example,+917386876489,3690000.0,,Customer
+acc_000156,HX-10156,Lotus Logistics,Gurugram,North,Enterprise,usr_01,ops@lotuslogistics.example,+919689085068,3602000.0,,Prospect
+acc_000157,HX-10157,Northstar Hotels,Navi Mumbai,West,Mid-Market,usr_10,ops@northstarhotels.example,+917940082608,386000.0,,Customer
+acc_000158,HX-10158,Saffron Builders,Surat,West,Enterprise,usr_07,ops@saffronbuilders.example,+917267541023,3063000.0,,Prospect
+acc_000159,HX-10159,Quantum Retail,Guwahati,East,Mid-Market,usr_07,ops@quantumretail.example,+919307685693,876000.0,,Prospect
+acc_000160,HX-10160,Falcon Logistics,Jaipur,North,SMB,usr_07,ops@falconlogistics.example,+917516637814,197000.0,,Customer
+acc_000161,HX-10161,Quantum Facility Services,Patna,East,SMB,usr_04,ops@quantumfacilityservices.example,+919771738646,121000.0,,Churned
+acc_000162,HX-10162,Redwood Freight,Lucknow,North,SMB,usr_08,ops@redwoodfreight.example,+918508043858,116000.0,,Churned
+acc_000163,HX-10163,Granite Engineering,Hyderabad,South,Mid-Market,usr_03,ops@graniteengineering.example,+918321775222,811000.0,,Prospect
+acc_000164,HX-10164,Silverline Retail,Noida,North,SMB,usr_04,ops@silverlineretail.example,+919611038783,172000.0,,Customer
+acc_000165,HX-10165,Monsoon Builders,Ahmedabad,West,SMB,usr_04,ops@monsoonbuilders.example,+918420318410,172000.0,,Customer
+acc_000166,HX-10166,Cobalt Telecom,Chennai,South,SMB,usr_04,ops@cobalttelecom.example,+917968500544,230000.0,,Customer
+acc_000167,HX-10167,Redwood Logistics,Guwahati,East,Enterprise,usr_02,ops@redwoodlogistics.example,+919709258835,1616000.0,,Customer
+acc_000168,HX-10168,Monsoon Diagnostics,Kolkata,East,Mid-Market,usr_07,ops@monsoondiagnostics.example,+919256210155,667000.0,,Customer
+acc_000169,HX-10169,Silverline Facility Services,Noida,North,Mid-Market,usr_02,ops@silverlinefacilityservices.example,+917236905317,673000.0,,Prospect
+acc_000170,HX-10170,Horizon Networks,Guwahati,East,Enterprise,usr_10,ops@horizonnetworks.example,+919892211618,2175000.0,,Customer
+acc_000171,HX-10171,Sapphire Learning,Guwahati,East,Mid-Market,usr_08,ops@sapphirelearning.example,+919223874983,810000.0,,Churned
+acc_000172,HX-10172,Nimbus Networks,Hyderabad,South,SMB,usr_07,ops@nimbusnetworks.example,+917033934528,117000.0,,Churned
+acc_000173,HX-10173,Indigo Power,Mumbai,West,Mid-Market,usr_09,ops@indigopower.example,+917001936634,402000.0,,Customer
+acc_000174,HX-10174,Meridian Logistics,Kolkata,East,Mid-Market,usr_01,ops@meridianlogistics.example,+919102569944,391000.0,,Prospect
+acc_000175,HX-10175,Vertex Diagnostics,Lucknow,North,SMB,usr_03,ops@vertexdiagnostics.example,+919116349043,120000.0,,Prospect
+acc_000176,HX-10176,Zenith Retail,Lucknow,North,SMB,usr_08,ops@zenithretail.example,+918927929299,194000.0,,Customer
+acc_000177,HX-10177,Bluepeak Utilities,Noida,North,Enterprise,usr_07,ops@bluepeakutilities.example,+918023468255,2389000.0,,Prospect
+acc_000178,HX-10178,Sapphire Logistics,Bengaluru,South,Mid-Market,usr_01,ops@sapphirelogistics.example,+918311732439,363000.0,,Prospect
+acc_000179,HX-10179,Sapphire Infra,Bengaluru,South,Mid-Market,usr_07,ops@sapphireinfra.example,+919115464447,419000.0,,Churned
+acc_000180,HX-10180,Saffron Retail,Gurugram,North,SMB,usr_07,ops@saffronretail.example,+918891487245,96000.0,,Customer
+acc_000181,HX-10181,Indigo Utilities,Ahmedabad,West,SMB,usr_08,ops@indigoutilities.example,+919592233004,198000.0,,Customer
+acc_000182,HX-10182,Cobalt Movers,Bengaluru,South,SMB,usr_03,ops@cobaltmovers.example,+919090260573,193000.0,,Prospect
+acc_000183,HX-10183,Quantum Hotels,Lucknow,North,SMB,usr_10,ops@quantumhotels.example,+919572929005,106000.0,,Prospect
+acc_000184,HX-10184,Northstar Movers,Jaipur,North,Mid-Market,usr_06,ops@northstarmovers.example,+918348740016,516000.0,,Churned
+acc_000185,HX-10185,Horizon Facility Services,Navi Mumbai,West,SMB,usr_03,ops@horizonfacilityservices.example,+918359639282,177000.0,,Prospect
+acc_000186,HX-10186,Pinnacle Facility Services,Pune,West,Enterprise,usr_07,ops@pinnaclefacilityservices.example,+918140649415,2060000.0,,Churned
+acc_000187,HX-10187,Orion Hotels,Mysuru,South,Mid-Market,usr_03,ops@orionhotels.example,+917063709870,676000.0,,Customer
+acc_000188,HX-10188,Orion Freight,Hyderabad,South,SMB,usr_03,ops@orionfreight.example,+918732927501,114000.0,,Prospect
+acc_000189,HX-10189,Redwood Builders,Lucknow,North,Mid-Market,usr_11,ops@redwoodbuilders.example,+918566899158,387000.0,,Prospect
+acc_000190,HX-10190,Lotus Diagnostics,Noida,North,SMB,usr_02,ops@lotusdiagnostics.example,+918986684259,227000.0,,Prospect
+acc_000191,HX-10191,Summit Builders,Chennai,South,SMB,usr_07,ops@summitbuilders.example,+919540495378,145000.0,,Customer
+acc_000192,HX-10192,Cobalt Retail,Pune,West,Mid-Market,usr_08,ops@cobaltretail.example,+918700450337,777000.0,,Customer
+acc_000193,HX-10193,Meridian Utilities,Pune,West,Mid-Market,usr_02,ops@meridianutilities.example,+917817712883,677000.0,,Prospect
+acc_000194,HX-10194,Zenith Diagnostics,Gurugram,North,SMB,usr_04,ops@zenithdiagnostics.example,+919335153345,151000.0,,Customer
+acc_000195,HX-10195,Horizon Retail,Patna,East,SMB,usr_05,ops@horizonretail.example,+918698362514,221000.0,,Customer
+acc_000196,HX-10196,Crescent Utilities,Kolkata,East,SMB,usr_07,ops@crescentutilities.example,+917831852524,222000.0,,Customer
+acc_000197,HX-10197,Nimbus Builders,Mumbai,West,SMB,usr_03,ops@nimbusbuilders.example,+918159955228,124000.0,,Customer
+acc_000198,HX-10198,Horizon Hotels,Patna,East,SMB,usr_09,ops@horizonhotels.example,+917068432832,206000.0,,Prospect
+acc_000199,HX-10199,Crescent Facility Services,Pune,West,SMB,usr_11,ops@crescentfacilityservices.example,+917107533914,112000.0,,Prospect
+acc_000200,HX-10200,Sapphire Facility Services,Kolkata,East,Enterprise,usr_06,ops@sapphirefacilityservices.example,+917506057103,1710000.0,,Customer
+acc_000201,HX-10201,Granite Telecom,Gurugram,North,Enterprise,usr_05,ops@granitetelecom.example,+917498189695,2919000.0,,Customer
+acc_000202,HX-10202,Crescent Hotels,Mumbai,West,Mid-Market,usr_04,ops@crescenthotels.example,+918610388757,840000.0,,Customer
+acc_000203,HX-10203,Cobalt Engineering,Chennai,South,SMB,usr_09,ops@cobaltengineering.example,+919854907589,194000.0,,Prospect
+acc_000204,HX-10204,Northstar Infra,Delhi,North,SMB,usr_06,ops@northstarinfra.example,+918309644278,226000.0,,Prospect
+acc_000205,HX-10205,Bluepeak Hotels,Bhubaneswar,East,SMB,usr_05,ops@bluepeakhotels.example,+917602743346,203000.0,,Customer
+acc_000206,HX-10206,Nimbus Freight,Kochi,South,Mid-Market,usr_05,ops@nimbusfreight.example,+918095696526,799000.0,,Customer
+acc_000207,HX-10207,Bluepeak Logistics,Patna,East,Enterprise,usr_02,ops@bluepeaklogistics.example,+917961698839,3033000.0,,Prospect
+acc_000208,HX-10208,Zenith Freight,Guwahati,East,SMB,usr_10,ops@zenithfreight.example,+918692573108,145000.0,,Customer
+acc_000209,HX-10209,Zenith Power,Pune,West,SMB,usr_04,ops@zenithpower.example,+917873291952,166000.0,,Churned
+acc_000210,HX-10210,Northstar Diagnostics,Lucknow,North,SMB,usr_07,ops@northstardiagnostics.example,+918208299261,128000.0,,Prospect
+acc_000211,HX-10211,Zenith Movers,Bengaluru,South,SMB,usr_06,ops@zenithmovers.example,+918791548144,171000.0,,Customer
+acc_000212,HX-10212,Orion Utilities,Mumbai,West,SMB,usr_08,ops@orionutilities.example,+918456118332,148000.0,,Customer
+acc_000213,HX-10213,Bluepeak Power,Noida,North,SMB,usr_09,ops@bluepeakpower.example,+917249633204,165000.0,,Customer
+acc_000214,HX-10214,Summit Learning,Pune,West,SMB,usr_01,ops@summitlearning.example,+919494178477,184000.0,,Customer
+acc_000215,HX-10215,Silverline Learning,Patna,East,SMB,usr_02,ops@silverlinelearning.example,+917482741084,91000.0,,Customer
+acc_000216,HX-10216,Trident Learning,Mumbai,West,SMB,usr_01,ops@tridentlearning.example,+917756197686,204000.0,,Customer
+acc_000217,HX-10217,Apex Utilities,Mumbai,West,SMB,usr_11,ops@apexutilities.example,+918822529969,234000.0,,Prospect
+acc_000218,HX-10218,Sapphire Diagnostics,Kochi,South,SMB,usr_03,ops@sapphirediagnostics.example,+918187658360,218000.0,,Prospect
+acc_000219,HX-10219,Redwood Networks,Surat,West,SMB,usr_05,ops@redwoodnetworks.example,+917902077680,115000.0,,Prospect
+acc_000220,HX-10220,Redwood Diagnostics,Bengaluru,South,SMB,usr_06,ops@redwooddiagnostics.example,+917927042338,219000.0,,Customer
+acc_000221,HX-10221,Evergreen Telecom,Navi Mumbai,West,Mid-Market,usr_11,ops@evergreentelecom.example,+918692758769,624000.0,,Customer
+acc_000222,HX-10222,Saffron Learning,Gurugram,North,Mid-Market,usr_03,ops@saffronlearning.example,+917312644155,436000.0,,Customer
+acc_000223,HX-10223,Sapphire Movers,Bengaluru,South,SMB,usr_04,ops@sapphiremovers.example,+919260253139,118000.0,,Customer
+acc_000224,HX-10224,Saffron Telecom,Mumbai,West,SMB,usr_11,ops@saffrontelecom.example,+917545643699,186000.0,,Customer
+acc_000225,HX-10225,Horizon Infra,Bhubaneswar,East,SMB,usr_08,ops@horizoninfra.example,+917418834249,163000.0,,Customer
+acc_000226,HX-10226,Zenith Builders,Ahmedabad,West,Enterprise,usr_06,ops@zenithbuilders.example,+917016428627,3992000.0,,Prospect
+acc_000227,HX-10227,Indigo Networks,Patna,East,SMB,usr_06,ops@indigonetworks.example,+919722738271,170000.0,,Prospect
+acc_000228,HX-10228,Monsoon Movers,Noida,North,SMB,usr_09,ops@monsoonmovers.example,+918389215780,107000.0,,Prospect
+acc_000229,HX-10229,Summit Facility Services,Guwahati,East,SMB,usr_11,ops@summitfacilityservices.example,+917124993052,173000.0,,Customer
+acc_000230,HX-10230,Granite Networks,Mumbai,West,SMB,usr_02,ops@granitenetworks.example,+917267444947,107000.0,,Customer
+acc_000231,HX-10231,Evergreen Infra,Noida,North,SMB,usr_08,ops@evergreeninfra.example,+918496858666,201000.0,,Prospect
+acc_000232,HX-10232,Nimbus Logistics,Mysuru,South,SMB,usr_01,ops@nimbuslogistics.example,+919695539279,182000.0,,Customer
+acc_000233,HX-10233,Granite Utilities,Lucknow,North,Mid-Market,usr_10,ops@graniteutilities.example,+917253859141,530000.0,,Customer
+acc_000234,HX-10234,Summit Movers,Gurugram,North,Mid-Market,usr_04,ops@summitmovers.example,+919085936515,736000.0,,Prospect
+acc_000235,HX-10235,Saffron Networks,Mumbai,West,Mid-Market,usr_07,ops@saffronnetworks.example,+919252900754,556000.0,,Churned
+acc_000236,HX-10236,Orion Telecom,Navi Mumbai,West,SMB,usr_01,ops@oriontelecom.example,+918431615573,177000.0,,Churned
+acc_000237,HX-10237,Trident Logistics,Navi Mumbai,West,SMB,usr_06,ops@tridentlogistics.example,+918878365683,202000.0,,Customer
+acc_000238,HX-10238,Monsoon Infra,Jaipur,North,Enterprise,usr_04,ops@monsooninfra.example,+918124005636,1572000.0,,Prospect
+acc_000239,HX-10239,Nimbus Retail,Guwahati,East,SMB,usr_01,ops@nimbusretail.example,+918761745978,178000.0,,Prospect
+acc_000240,HX-10240,Silverline Freight,Navi Mumbai,West,Mid-Market,usr_11,ops@silverlinefreight.example,+917518034251,748000.0,,Customer
+acc_000241,HX-10241,Nimbus Movers,Kolkata,East,SMB,usr_08,ops@nimbusmovers.example,+918176028475,159000.0,,Customer
+acc_000242,HX-10242,Granite Infra,Noida,North,Mid-Market,usr_05,ops@graniteinfra.example,+917322334692,672000.0,,Customer
+acc_000243,HX-10243,Cobalt Infra,Jaipur,North,Mid-Market,usr_06,ops@cobaltinfra.example,+918641924303,623000.0,,Prospect
+acc_000244,HX-10244,Northstar Engineering,Patna,East,Mid-Market,usr_05,ops@northstarengineering.example,+917333696399,462000.0,,Prospect
+acc_000245,HX-10245,Apex Engineering,Bhubaneswar,East,Mid-Market,usr_11,ops@apexengineering.example,+918426571244,853000.0,,Prospect
+acc_000246,HX-10246,Quantum Movers,Surat,West,Mid-Market,usr_09,ops@quantummovers.example,+917273095185,858000.0,,Prospect
+acc_000247,HX-10247,Trident Diagnostics,Patna,East,Mid-Market,usr_11,ops@tridentdiagnostics.example,+917515659125,654000.0,,Customer
+acc_000248,HX-10248,Evergreen Freight,Kochi,South,Enterprise,usr_08,ops@evergreenfreight.example,+917252707669,2852000.0,,Customer
+acc_000249,HX-10249,Trident Power,Chennai,South,SMB,usr_05,ops@tridentpower.example,+918305969475,222000.0,,Customer
+acc_000250,HX-10250,Crescent Infra,Bhubaneswar,East,SMB,usr_03,ops@crescentinfra.example,+917056155133,101000.0,,Prospect
+acc_000251,HX-10251,Redwood Power,Delhi,North,SMB,usr_08,ops@redwoodpower.example,+919111600824,160000.0,,Churned
+acc_000252,HX-10252,Northstar Learning,Jaipur,North,SMB,usr_10,ops@northstarlearning.example,+919473733429,117000.0,,Customer
+acc_000253,HX-10253,Cobalt Builders,Bengaluru,South,SMB,usr_08,ops@cobaltbuilders.example,+918204876807,137000.0,,Prospect
+acc_000254,HX-10254,Vertex Facility Services,Patna,East,Mid-Market,usr_11,ops@vertexfacilityservices.example,+919209238015,632000.0,,Customer
+acc_000255,HX-10255,Northstar Facility Services,Bhubaneswar,East,Enterprise,usr_03,ops@northstarfacilityservices.example,+917962095417,1728000.0,,Churned
+acc_000256,HX-10256,Sapphire Builders,Mumbai,West,SMB,usr_05,ops@sapphirebuilders.example,+917956936060,214000.0,,Customer
+acc_000257,HX-10257,Sapphire Telecom,Hyderabad,South,Enterprise,usr_04,ops@sapphiretelecom.example,+917845500006,2342000.0,,Prospect
+acc_000258,HX-10258,Trident Movers,Bengaluru,South,Enterprise,usr_11,ops@tridentmovers.example,+918245385008,3239000.0,,Churned
+acc_000259,HX-10259,Northstar Telecom,Guwahati,East,SMB,usr_09,ops@northstartelecom.example,+918641785286,149000.0,,Customer
+acc_000260,HX-10260,Orion Power,Hyderabad,South,SMB,usr_11,ops@orionpower.example,+917613034798,149000.0,,Customer
+acc_000261,HX-10261,Nimbus Utilities,Navi Mumbai,West,SMB,usr_06,ops@nimbusutilities.example,+919324292445,125000.0,,Customer
+acc_000262,HX-10262,Zenith Engineering,Mumbai,West,Enterprise,usr_06,ops@zenithengineering.example,+917627938452,2848000.0,,Customer
+acc_000263,HX-10263,Quantum Builders,Guwahati,East,SMB,usr_06,ops@quantumbuilders.example,+917400809398,236000.0,,Customer
+acc_000264,HX-10264,Summit Logistics,Delhi,North,Enterprise,usr_08,ops@summitlogistics.example,+917293241663,2280000.0,,Prospect
+acc_000265,HX-10265,Quantum Power,Pune,West,Mid-Market,usr_04,ops@quantumpower.example,+918148500771,673000.0,,Customer
+acc_000266,HX-10266,Zenith Hotels,Mysuru,South,SMB,usr_05,ops@zenithhotels.example,+917897357739,90000.0,,Churned
+acc_000267,HX-10267,Apex Builders,Navi Mumbai,West,SMB,usr_03,ops@apexbuilders.example,+917613555389,211000.0,,Prospect
+acc_000268,HX-10268,Summit Utilities,Bhubaneswar,East,SMB,usr_05,ops@summitutilities.example,+918217129965,165000.0,,Prospect
+acc_000269,HX-10269,Cobalt Utilities,Bhubaneswar,East,Mid-Market,usr_10,ops@cobaltutilities.example,+917712274529,718000.0,,Churned
+acc_000270,HX-10270,Crescent Builders,Pune,West,SMB,usr_09,ops@crescentbuilders.example,+918903423533,122000.0,,Customer
+acc_000271,HX-10271,Granite Hotels,Kochi,South,Mid-Market,usr_07,ops@granitehotels.example,+917489772186,447000.0,,Prospect
+acc_000272,HX-10272,Meridian Engineering,Bhubaneswar,East,SMB,usr_08,ops@meridianengineering.example,+917153363346,199000.0,,Customer
+acc_000273,HX-10273,Apex Learning,Gurugram,North,Mid-Market,usr_08,ops@apexlearning.example,+919006170587,496000.0,,Customer
+acc_000274,HX-10274,Meridian Builders,Jaipur,North,SMB,usr_02,ops@meridianbuilders.example,+918183532796,193000.0,,Prospect
+acc_000275,HX-10275,Lotus Freight,Lucknow,North,Mid-Market,usr_06,ops@lotusfreight.example,+919317058213,828000.0,,Customer
+acc_000276,HX-10276,Indigo Builders,Jaipur,North,Enterprise,usr_08,ops@indigobuilders.example,+917159620640,3007000.0,,Prospect
+acc_000277,HX-10277,Nimbus Diagnostics,Patna,East,SMB,usr_01,ops@nimbusdiagnostics.example,+917512153361,149000.0,,Prospect
+acc_000278,HX-10278,Evergreen Movers,Patna,East,Enterprise,usr_09,ops@evergreenmovers.example,+918033495423,2748000.0,,Customer
+acc_000279,HX-10279,Falcon Networks,Jaipur,North,SMB,usr_07,ops@falconnetworks.example,+917268309749,118000.0,,Prospect
+acc_000280,HX-10280,Orion Retail,Navi Mumbai,West,SMB,usr_07,ops@orionretail.example,+918627076559,96000.0,,Customer
+acc_000281,HX-10281,Pinnacle Builders,Ahmedabad,West,SMB,usr_05,ops@pinnaclebuilders.example,+919115403808,161000.0,,Prospect
+acc_000282,HX-10282,Granite Retail,Pune,West,SMB,usr_07,ops@graniteretail.example,+919873203781,148000.0,,Customer
+acc_000283,HX-10283,Bluepeak Facility Services,Lucknow,North,SMB,usr_04,ops@bluepeakfacilityservices.example,+917906605183,105000.0,,Customer
+acc_000284,HX-10284,Falcon Builders,Guwahati,East,Mid-Market,usr_04,ops@falconbuilders.example,+917775129630,422000.0,,Customer
+acc_000285,HX-10285,Northstar Logistics,Ahmedabad,West,Mid-Market,usr_05,ops@northstarlogistics.example,+919982913621,931000.0,,Prospect
+acc_000286,HX-10286,Cobalt Freight,Surat,West,SMB,usr_05,ops@cobaltfreight.example,+919140732852,109000.0,,Customer
+acc_000287,HX-10287,Zenith Logistics,Gurugram,North,SMB,usr_07,ops@zenithlogistics.example,+918673506113,232000.0,,Customer
+acc_000288,HX-10288,Falcon Infra,Navi Mumbai,West,Enterprise,usr_08,ops@falconinfra.example,+917311555521,3870000.0,,Customer
+acc_000289,HX-10289,Pinnacle Movers,Lucknow,North,Mid-Market,usr_04,ops@pinnaclemovers.example,+919021989120,700000.0,,Churned
+acc_000290,HX-10290,Redwood Telecom,Pune,West,Enterprise,usr_05,ops@redwoodtelecom.example,+918538195516,3336000.0,,Customer
+acc_000291,HX-10291,Redwood Facility Services,Kolkata,East,Mid-Market,usr_08,ops@redwoodfacilityservices.example,+919363304291,456000.0,,Customer
+acc_000292,HX-10292,Summit Hotels,Ahmedabad,West,SMB,usr_02,ops@summithotels.example,+919971974004,179000.0,,Prospect
+acc_000293,HX-10293,Redwood Infra,Jaipur,North,Mid-Market,usr_06,ops@redwoodinfra.example,+917190314667,512000.0,,Customer
+acc_000294,HX-10294,Northstar Builders,Gurugram,North,SMB,usr_07,ops@northstarbuilders.example,+917774533571,133000.0,,Prospect
+acc_000295,HX-10295,Falcon Diagnostics,Lucknow,North,SMB,usr_08,ops@falcondiagnostics.example,+918277528176,141000.0,,Prospect
+acc_000296,HX-10296,Orion Engineering,Guwahati,East,Enterprise,usr_04,ops@orionengineering.example,+918406076621,1711000.0,,Customer
+acc_000297,HX-10297,Redwood Engineering,Lucknow,North,SMB,usr_04,ops@redwoodengineering.example,+919575053955,183000.0,,Prospect
+acc_000298,HX-10298,Meridian Infra,Bengaluru,South,SMB,usr_05,ops@meridianinfra.example,+919175290173,107000.0,,Prospect
+acc_000299,HX-10299,Crescent Logistics,Gurugram,North,SMB,usr_10,ops@crescentlogistics.example,+919108878235,214000.0,,Churned
+acc_000300,HX-10300,Cobalt Diagnostics,Patna,East,SMB,usr_09,ops@cobaltdiagnostics.example,+917354209130,95000.0,,Prospect
+acc_000301,HX-10150,Meridian Retail Pvt Ltd,Pune,West,Mid-Market,usr_03,ops@meridianretail.example,+917642823073,477000.0,,Prospect

@@ -1,0 +1,115 @@
+Customer Ref,Account Name,City,Region,Segment,Owner Email,Notes (sales team),Contact Email,Contact Phone,ACV (INR),Product Line,Status
+HX-10001,  Vertex Power ,Lucknow,north,Enterprise,karthik.shetty@helixa.example,,ops@vertexpower.example,+919390402793,"2,552,000",,Customer
+HX-10002,  Cobalt Networks ,Navi Mumbai,West,mid market,RAHUL.BANERJEE@HELIXA.EXAMPLE,,ops@cobaltnetworks.example,+91-8030509027,"362,000",,Prospect
+hx-10003,Evergreen Utilities,Jaipur,North,SMB,divya.joshi@helixa.example,,ops@evergreenutilities.example,+918349621006,₹1.22L,,Prospect
+HX-10004,Quantum Networks,NAVI MUMBAI,West,Enterprise,DIVYA.JOSHI@HELIXA.EXAMPLE,,ops@quantumnetworks.example,7327791474,₹33.08L,,Prospect
+hx-10005,Lotus Telecom,Guwahati,east,SMB,ananya.iyer@helixa.example,,ops@lotustelecom.example,+918584175506,145000.0,,Customer
+HX-10006,  Bluepeak Movers ,Surat,west,Enterprise,meera.pillai@helixa.example,Asked for case studies,ops@bluepeakmovers.example,+919577690096,3689000.0,,Prospect
+HX-10007,Trident Telecom,Surat,West,Mid-Market,meera.pillai@helixa.example,,ops@tridenttelecom.example,9224738229,843000.0,,Customer
+HX-10008,Monsoon Engineering,Lucknow,North,Enterprise,DIVYA.JOSHI@HELIXA.EXAMPLE,Renewal call booked,ops@monsoonengineering.example,+91-7440562206,"3,293,000",,Customer
+HX-10009,  Orion Diagnostics ,Bengaluru,South,Enterprise,divya.joshi@helixa.example,Renewal call booked,ops@oriondiagnostics.example,8961925365,3186000.0,,Customer
+HX-10010,Lotus Infra,PATNA,east,Mid-Market,kavya.menon@helixa.example,,ops@lotusinfra.example,+918860007896,482000.0,,Customer
+hx-10011,Apex Logistics,Mysuru,South,Mid-Market,rahul.banerjee@helixa.example,,ops@apexlogistics.example,+91-9245790312,916000.0,,Prospect
+HX-10012,Crescent Telecom,Surat,west,SMB,kavya.menon@helixa.example,Budget in Q1,ops@crescenttelecom.example,93958 95984,190000.0,,Prospect
+hx-10013,  Evergreen Power ,Mumbai,West,Enterprise,RAHUL.BANERJEE@HELIXA.EXAMPLE,Renewal call booked,ops@evergreenpower.example,99606 63259,3291000.0,,Churned
+HX-10014,Pinnacle Diagnostics,KOCHI,South,Enterprise,rohan.mehta@helixa.example,Asked for case studies,ops@pinnaclediagnostics.example,+91-9785493491,2166000.0,,Customer
+hx-10015,Vertex Retail,Mumbai,West,SMB,rohan.mehta@helixa.example,Renewal call booked,ops@vertexretail.example,+91-7000918992,₹1.58L,,Customer
+HX-10016,Nimbus Learning,Mysuru,South,SMB,ANANYA.IYER@HELIXA.EXAMPLE,Budget in Q1,ops@nimbuslearning.example,93469 78943,233000.0,,Customer
+hx-10017,Granite Power,Mysuru,South,SMB,karthik.shetty@helixa.example,,ops@granitepower.example,+919113076312,193000.0,,Churned
+HX-10018,Lotus Retail,NAVI MUMBAI,West,mid market,MEERA.PILLAI@HELIXA.EXAMPLE,Renewal call booked,ops@lotusretail.example,+91-8248461747,"411,000",,Customer
+hx-10019,Orion Networks,Patna,east,Mid-Market,priya.nair@helixa.example,,ops@orionnetworks.example,+91-9233515788,₹8.44L,,Prospect
+HX-10020,Vertex Infra,Noida,North,SMB,divya.joshi@helixa.example,,ops@vertexinfra.example,8517853490,"230,000",,Churned
+HX-10021,Apex Hotels,AHMEDABAD,West,SMB,rahul.banerjee@helixa.example,,ops@apexhotels.example,8400342938,"227,000",,Customer
+HX-10022,Redwood Learning,Mysuru,South,SMB,vikram.rao@helixa.example,,ops@redwoodlearning.example,8862330308,184000.0,,Customer
+HX-10023,  Summit Freight ,DELHI,North,Mid-Market,vikram.rao@helixa.example,,ops@summitfreight.example,+919779833638,"913,000",,Prospect
+HX-10024,Lotus Movers,GURUGRAM,North,SMB,RAHUL.BANERJEE@HELIXA.EXAMPLE,Budget in Q1,ops@lotusmovers.example,+919914713296,"222,000",,Prospect
+HX-10025,  Trident Retail ,Chennai,south,SMB,kavya.menon@helixa.example,Budget in Q1,ops@tridentretail.example,+91-8171696706,"154,000",,Customer
+hx-10026,  Nimbus Infra ,Bhubaneswar,East,SMB,sneha.kulkarni@helixa.example,,ops@nimbusinfra.example,08992500832,"165,000",,Customer
+hx-10027,Silverline Telecom,NAVI MUMBAI,West,SMB,rahul.banerjee@helixa.example,Asked for case studies,ops@silverlinetelecom.example,+91-8909469009,108000.0,,Customer
+HX-10028,  Pinnacle Utilities ,Gurugram,north,Enterprise,ananya.iyer@helixa.example,,ops@pinnacleutilities.example,+917399945615,3697000.0,,Customer
+HX-10029,  Silverline Hotels ,Hyderabad,South,Enterprise,priya.nair@helixa.example,Asked for case studies,ops@silverlinehotels.example,+918510547414,₹29.05L,,Customer
+HX-10030,Vertex Learning,Bhubaneswar,East,mid market,karthik.shetty@helixa.example,,ops@vertexlearning.example,+918265727380,698000.0,,Customer
+HX-10031,Orion Facility Services,PATNA,East,SMB,PRIYA.NAIR@HELIXA.EXAMPLE,Renewal call booked,ops@orionfacilityservices.example,7455420009,₹1.93L,,Customer
+HX-10032,Sapphire Freight,NOIDA,North,Mid-Market,karthik.shetty@helixa.example,,ops@sapphirefreight.example,07274512978,535000.0,,Prospect
+hx-10033,Pinnacle Telecom,NOIDA,North,SMB,KAVYA.MENON@HELIXA.EXAMPLE,Renewal call booked,ops@pinnacletelecom.example,70662 71313,99000.0,,Prospect
+HX-10034,  Evergreen Facility Services ,Lucknow,North,mid market,ARJUN.REDDY@HELIXA.EXAMPLE,Asked for case studies,ops@evergreenfacilityservices.example,+91-8352804891,828000.0,,Customer
+HX-10035,Granite Builders,Noida,North,Enterprise,karthik.shetty@helixa.example,Renewal call booked,ops@granitebuilders.example,+91-7926150545,₹29.85L,,Customer
+HX-10036,Falcon Movers,Lucknow,North,mid market,divya.joshi@helixa.example,Renewal call booked,ops@falconmovers.example,08080517428,593000.0,,Churned
+hx-10037,  Quantum Logistics ,Ahmedabad,West,Enterprise,ARJUN.REDDY@HELIXA.EXAMPLE,Renewal call booked,ops@quantumlogistics.example,+91-8243632232,"3,318,000",,Customer
+HX-10038,Vertex Telecom,MUMBAI,west,SMB,meera.pillai@helixa.example,Budget in Q1,ops@vertextelecom.example,08470956925,120000.0,,Prospect
+HX-10039,  Vertex Engineering ,GURUGRAM,north,SMB,MEERA.PILLAI@HELIXA.EXAMPLE,Asked for case studies,ops@vertexengineering.example,85205 93017,180000.0,,Churned
+HX-10040,Evergreen Logistics,Ahmedabad,west,Mid-Market,kavya.menon@helixa.example,Renewal call booked,ops@evergreenlogistics.example,08649722352,₹5.86L,,Customer
+,,,,,,,,,,,
+hx-10041,Falcon Retail,BENGALURU,South,SMB,DIVYA.JOSHI@HELIXA.EXAMPLE,,ops@falconretail.example,93249 97871,₹1.93L,,Prospect
+hx-10042,Pinnacle Networks,BENGALURU,South,SMB,sneha.kulkarni@helixa.example,,ops@pinnaclenetworks.example,9324221467,₹1.62L,,Prospect
+HX-10043,Horizon Engineering,Lucknow,North,Enterprise,ANANYA.IYER@HELIXA.EXAMPLE,Asked for case studies,ops@horizonengineering.example,09792644554,"3,665,000",,Customer
+HX-10044,  Pinnacle Power ,Kolkata,East,SMB,divya.joshi@helixa.example,Renewal call booked,ops@pinnaclepower.example,+91-8042845984,161000.0,,Churned
+hx-10045,  Falcon Hotels ,KOCHI,South,Enterprise,arjun.reddy@helixa.example,,ops@falconhotels.example,+91-7998634558,"2,904,000",,Prospect
+HX-10046,Crescent Power,Patna,east,SMB,meera.pillai@helixa.example,,ops@crescentpower.example,+91-9036083611,225000.0,,Customer
+HX-10047,Evergreen Retail,Chennai,South,Mid-Market,rahul.banerjee@helixa.example,Budget in Q1,ops@evergreenretail.example,+91-7022814044,"930,000",,Customer
+HX-10048,  Trident Builders ,Pune,West,Mid-Market,rohan.mehta@helixa.example,,ops@tridentbuilders.example,82843 50722,584000.0,,Customer
+HX-10049,Orion Builders,Delhi,North,Enterprise,meera.pillai@helixa.example,,ops@orionbuilders.example,79325 34395,₹36.25L,,Customer
+HX-10050,Evergreen Learning,JAIPUR,North,Enterprise,meera.pillai@helixa.example,,ops@evergreenlearning.example,9218762629,"3,530,000",,Customer
+HX-10051,  Trident Facility Services ,JAIPUR,North,SMB,arjun.reddy@helixa.example,,ops@tridentfacilityservices.example,+919351453207,"129,000",,Prospect
+hx-10052,Saffron Freight,Hyderabad,south,SMB,sneha.kulkarni@helixa.example,Renewal call booked,ops@saffronfreight.example,09324287353,₹1.33L,,Prospect
+HX-10053,  Bluepeak Retail ,Jaipur,North,Enterprise,kavya.menon@helixa.example,Budget in Q1,ops@bluepeakretail.example,8527539997,₹35.30L,,Churned
+hx-10054,Lotus Engineering,LUCKNOW,North,SMB,priya.nair@helixa.example,,ops@lotusengineering.example,+917704108340,₹0.94L,,Prospect
+HX-10055,Meridian Freight,Delhi,North,Enterprise,ARJUN.REDDY@HELIXA.EXAMPLE,,ops@meridianfreight.example,+91-8299866628,"2,040,000",,Prospect
+HX-10056,Indigo Retail,HYDERABAD,South,SMB,rahul.banerjee@helixa.example,,ops@indigoretail.example,74612 51642,"221,000",Workforce Scheduling,Customer
+HX-10057,  Bluepeak Telecom ,Guwahati,east,Mid-Market,divya.joshi@helixa.example,Budget in Q1,ops@bluepeaktelecom.example,9142112363,₹4.33L,,Customer
+HX-10058,Quantum Freight,Ahmedabad,west,Enterprise,rohan.mehta@helixa.example,,ops@quantumfreight.example,+917296502462,"3,448,000",Asset Tracking,Customer
+HX-10059,Northstar Networks,Bhubaneswar,East,SMB,priya.nair@helixa.example,,ops@northstarnetworks.example,08395873060,"186,000",,Customer
+HX-10060,Horizon Movers,PUNE,West,SMB,VIKRAM.RAO@HELIXA.EXAMPLE,Budget in Q1,ops@horizonmovers.example,8988599924,"123,000",Workforce Scheduling,Customer
+HX-10061,  Quantum Infra ,Surat,West,SMB,arjun.reddy@helixa.example,Asked for case studies,ops@quantuminfra.example,+919821111913,200000.0,,Customer
+HX-10062,Horizon Utilities,Jaipur,north,SMB,sneha.kulkarni@helixa.example,Asked for case studies,ops@horizonutilities.example,07624326310,"172,000",Workforce Scheduling,Customer
+HX-10063,Lotus Networks,Lucknow,north,SMB,rahul.banerjee@helixa.example,,ops@lotusnetworks.example,+91-9719538591,"180,000",,Prospect
+HX-10064,Meridian Power,Surat,West,SMB,DIVYA.JOSHI@HELIXA.EXAMPLE,Budget in Q1,ops@meridianpower.example,+919718655542,₹2.33L,Workforce Scheduling,Customer
+HX-10065,  Lotus Hotels ,HYDERABAD,South,SMB,priya.nair@helixa.example,Budget in Q1,ops@lotushotels.example,+91-8716971064,199000.0,,Prospect
+hx-10066,Lotus Builders,PATNA,East,SMB,rahul.banerjee@helixa.example,,ops@lotusbuilders.example,+91-9074115801,"141,000",Field Service,Customer
+HX-10067,Vertex Freight,Bhubaneswar,east,SMB,rahul.banerjee@helixa.example,Renewal call booked,ops@vertexfreight.example,+919211657126,"158,000",,Customer
+HX-10068,Nimbus Hotels,Bengaluru,South,mid market,rohan.mehta@helixa.example,Budget in Q1,ops@nimbushotels.example,+91-7669271985,558000.0,Asset Tracking,Prospect
+HX-10069,  Redwood Retail ,Bengaluru,south,mid market,sneha.kulkarni@helixa.example,,ops@redwoodretail.example,+918791169101,₹7.87L,,Customer
+HX-10070,Vertex Logistics,Kolkata,east,Enterprise,priya.nair@helixa.example,,ops@vertexlogistics.example,09363229934,"3,336,000",Asset Tracking,Customer
+HX-10071,Northstar Freight,GUWAHATI,east,SMB,karthik.shetty@helixa.example,Renewal call booked,ops@northstarfreight.example,+919060263284,"154,000",,Customer
+HX-10072,Pinnacle Logistics,Surat,West,SMB,arjun.reddy@helixa.example,,ops@pinnaclelogistics.example,80902 89435,"215,000",Workforce Scheduling,Customer
+HX-10073,Quantum Telecom,NAVI MUMBAI,West,SMB,karthik.shetty@helixa.example,,ops@quantumtelecom.example,87646 24485,"219,000",,Customer
+HX-10074,Granite Freight,Kolkata,East,Enterprise,meera.pillai@helixa.example,Renewal call booked,ops@granitefreight.example,+919243875282,2990000.0,Asset Tracking,Churned
+HX-10075,Falcon Power,Bhubaneswar,East,SMB,sneha.kulkarni@helixa.example,,ops@falconpower.example,+91-9267712470,"202,000",,Prospect
+HX-10076,Vertex Movers,Chennai,South,SMB,VIKRAM.RAO@HELIXA.EXAMPLE,,ops@vertexmovers.example,+91-8842489764,"166,000",Workforce Scheduling,Customer
+HX-10077,  Meridian Diagnostics ,Hyderabad,South,mid market,divya.joshi@helixa.example,Renewal call booked,ops@meridiandiagnostics.example,+91-9795490963,"595,000",,Customer
+HX-10078,Orion Learning,Chennai,South,mid market,divya.joshi@helixa.example,Asked for case studies,ops@orionlearning.example,+919460768772,₹3.97L,Asset Tracking,Churned
+HX-10079,Zenith Telecom,Bhubaneswar,east,Enterprise,priya.nair@helixa.example,Renewal call booked,ops@zenithtelecom.example,08149155194,"4,690,000",,Customer
+hx-10080,  Sapphire Engineering ,Gurugram,north,mid market,kavya.menon@helixa.example,Budget in Q1,ops@sapphireengineering.example,+91-9754040914,734000.0,Asset Tracking,Churned
+hx-10081,Apex Telecom,Mysuru,South,Mid-Market,priya.nair@helixa.example,Budget in Q1,ops@apextelecom.example,+91-8999907928,₹7.68L,,Customer
+HX-10082,  Meridian Hotels ,Delhi,North,SMB,rohan.mehta@helixa.example,Asked for case studies,ops@meridianhotels.example,85162 35320,178000.0,Workforce Scheduling,Churned
+HX-10083,Monsoon Logistics,Bengaluru,south,Mid-Market,kavya.menon@helixa.example,Asked for case studies,ops@monsoonlogistics.example,9849277903,"744,000",,Customer
+HX-10084,Sapphire Retail,Kochi,south,Mid-Market,VIKRAM.RAO@HELIXA.EXAMPLE,,ops@sapphireretail.example,8599229892,455000.0,Asset Tracking,Churned
+hx-10085,Silverline Builders,Ahmedabad,West,SMB,divya.joshi@helixa.example,Budget in Q1,ops@silverlinebuilders.example,8325887761,₹1.84L,,Customer
+HX-10086,Lotus Learning,Pune,West,SMB,vikram.rao@helixa.example,Asked for case studies,ops at example dot com,+917497584234,203000.0,,Prospect
+HX-10087,Falcon Learning,Chennai,Central,SMB,divya.joshi@helixa.example,Budget in Q1,ops@falconlearning.example,+918862241519,118000.0,,Churned
+HX-10088,Silverline Logistics,Hyderabad,South,Mid-Market,nikhil.verma@helixa.example,Asked for case studies,ops@silverlinelogistics.example,+918568638070,599000.0,,Customer
+HX-10089,Redwood Movers,Patna,East,Enterprise,priya.nair@helixa.example,Asked for case studies,ops@redwoodmovers.example,+917461549298,TBD,,Customer
+HX-10090,,Navi Mumbai,West,Mid-Market,ananya.iyer@helixa.example,,ops@quantumdiagnostics.example,+919998686291,762000.0,,Prospect
+HX-10150,Meridian Retail,PUNE,West,mid market,priya.nair@helixa.example,Renewal call booked,ops@meridianretail.example,76428 23073,"477,000",,Prospect
+HX-10301,Lotus Facility Services Services,Noida,North,SMB,rahul.banerjee@helixa.example,New from expo leads,hello@lotusfacilityservicesservices.example,9345392612,21L,Field Service,Prospect
+HX-10302,Summit Learning Solutions,Bengaluru,South,SMB,rohan.mehta@helixa.example,New from expo leads,hello@summitlearningsolutions.example,9636773669,28L,Field Service,Prospect
+HX-10303,Cobalt Power Group,Noida,North,Enterprise,rahul.banerjee@helixa.example,New from expo leads,hello@cobaltpowergroup.example,9211451702,20L,Asset Tracking,Prospect
+HX-10304,Lotus Retail Solutions,Ahmedabad,West,Enterprise,divya.joshi@helixa.example,New from expo leads,hello@lotusretailsolutions.example,9854940312,19L,Asset Tracking,Prospect
+HX-10305,Indigo Movers Solutions,Noida,North,Enterprise,priya.nair@helixa.example,New from expo leads,hello@indigomoverssolutions.example,9331646417,2L,Asset Tracking,Prospect
+HX-10306,Horizon Telecom Solutions,Lucknow,North,Mid-Market,divya.joshi@helixa.example,New from expo leads,hello@horizontelecomsolutions.example,9856017272,9L,Asset Tracking,Prospect
+HX-10307,Lotus Builders Group,Kochi,South,SMB,rohan.mehta@helixa.example,New from expo leads,hello@lotusbuildersgroup.example,9281748993,4L,Field Service,Prospect
+HX-10308,Falcon Networks Group,Navi Mumbai,West,SMB,kavya.menon@helixa.example,New from expo leads,hello@falconnetworksgroup.example,9288128985,17L,Field Service,Prospect
+HX-10309,Nimbus Diagnostics Group,Noida,North,Mid-Market,kavya.menon@helixa.example,New from expo leads,hello@nimbusdiagnosticsgroup.example,9931183916,13L,Field Service,Prospect
+HX-10310,Meridian Engineering Services,Chennai,South,Mid-Market,rahul.banerjee@helixa.example,New from expo leads,hello@meridianengineeringservices.example,9770850310,3L,Workforce Scheduling,Prospect
+HX-10311,Redwood Retail Group,Gurugram,North,SMB,meera.pillai@helixa.example,New from expo leads,hello@redwoodretailgroup.example,9377151052,28L,Field Service,Prospect
+HX-10312,Horizon Telecom Services,Patna,East,SMB,meera.pillai@helixa.example,New from expo leads,hello@horizontelecomservices.example,9131529812,22L,Workforce Scheduling,Prospect
+HX-10313,Cobalt Engineering Services,Chennai,South,SMB,priya.nair@helixa.example,New from expo leads,hello@cobaltengineeringservices.example,9844086507,10L,Asset Tracking,Prospect
+HX-10314,Horizon Logistics Group,Ahmedabad,West,SMB,sneha.kulkarni@helixa.example,New from expo leads,hello@horizonlogisticsgroup.example,9428703809,6L,Asset Tracking,Prospect
+HX-10315,Vertex Networks Solutions,Bengaluru,South,SMB,sneha.kulkarni@helixa.example,New from expo leads,hello@vertexnetworkssolutions.example,9793443697,5L,Field Service,Prospect
+HX-10316,Crescent Engineering Services,Kolkata,East,Mid-Market,sneha.kulkarni@helixa.example,New from expo leads,hello@crescentengineeringservices.example,9441258843,27L,Asset Tracking,Prospect
+HX-10317,Crescent Utilities Services,Bhubaneswar,East,Enterprise,meera.pillai@helixa.example,New from expo leads,hello@crescentutilitiesservices.example,9253925708,8L,Workforce Scheduling,Prospect
+HX-10318,Trident Movers Solutions,Kochi,South,Mid-Market,sneha.kulkarni@helixa.example,New from expo leads,hello@tridentmoverssolutions.example,9950921118,18L,Asset Tracking,Prospect
+HX-10020,Vertex Infra,Pune,North,SMB,divya.joshi@helixa.example,Copied from old tracker,ops@vertexinfra.example,8517853490,"230,000",,Churned
+HX-10316,Crescent Engineering Services (2),Kolkata,East,Mid-Market,sneha.kulkarni@helixa.example,New from expo leads,hello@crescentengineeringservices.example,9441258843,27L,Asset Tracking,Prospect
+HX10319,Crescent Engineering Services,Kolkata,East,Mid-Market,sneha.kulkarni@helixa.example,New from expo leads,hello@crescentengineeringservices.example,9441258843,27L,Asset Tracking,Prospect
+,Crescent Utilities Services,Bhubaneswar,East,Enterprise,meera.pillai@helixa.example,New from expo leads,hello@crescentutilitiesservices.example,9253925708,8L,Workforce Scheduling,Prospect
