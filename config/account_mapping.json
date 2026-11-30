@@ -1,0 +1,23 @@
+{
+  "object": "accounts",
+  "key": {"column": "Customer Ref", "field": "external_ref", "pattern": "^HX-\\d{5}$"},
+  "blank_policy": "ignore",
+  "fields": [
+    {"column": "Account Name", "field": "account_name", "type": "text", "required": true},
+    {"column": "City", "field": "city", "type": "title", "required": true},
+    {"column": "Region", "field": "region", "type": "enum", "required": true,
+     "values": ["North", "South", "East", "West"]},
+    {"column": "Segment", "field": "segment", "type": "enum", "required": true,
+     "values": ["SMB", "Mid-Market", "Enterprise"],
+     "synonyms": {"mid market": "Mid-Market", "midmarket": "Mid-Market", "small business": "SMB",
+                  "ent": "Enterprise"}},
+    {"column": "Owner Email", "field": "owner_id", "type": "user_email", "required": true},
+    {"column": "Contact Email", "field": "contact_email", "type": "email"},
+    {"column": "Contact Phone", "field": "contact_phone", "type": "phone_in"},
+    {"column": "ACV (INR)", "field": "annual_contract_value", "type": "money_inr"},
+    {"column": "Product Line", "field": "product_line", "type": "enum",
+     "values": ["Field Service", "Asset Tracking", "Workforce Scheduling"]},
+    {"column": "Status", "field": "status", "type": "enum", "required": true,
+     "values": ["Prospect", "Customer", "Churned"]}
+  ]
+}
